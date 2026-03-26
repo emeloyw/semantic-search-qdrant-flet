@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.idea/
+qdrant_storage_flet/
+*.pyc
+data/
+notebooks/
